@@ -3,6 +3,9 @@ import agent as Agent
 import utils as Utils
 import embed
 import os as OS
+from dotenv import load_dotenv
+
+load_dotenv()
 
 def create_chat(id: str):
     chat = ST.container()

@@ -11,6 +11,9 @@ from langchain_community.chat_message_histories import ChatMessageHistory
 from langchain_core.runnables.history import RunnableWithMessageHistory
 from langchain.chains import create_history_aware_retriever, create_retrieval_chain
 from langchain_core.chat_history import BaseChatMessageHistory
+from dotenv import load_dotenv
+
+load_dotenv()
 
 class NewsChat:
     store = {}

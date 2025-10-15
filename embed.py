@@ -5,6 +5,9 @@ import requests
 import fitz  # PyMuPDF
 from chromadb.utils import embedding_functions
 import chromadb
+from dotenv import load_dotenv
+
+load_dotenv()
 
 def pdf_to_text(url):
     try:
